@@ -1,0 +1,6 @@
+{
+  "name": "Zakat Calculator & Islamic Wealth Guide",
+  "description": "Comprehensive Islamic Zakat calculator covering gold, silver, cash, business assets, rental properties, and investments with authentic Quran and Hadith references.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
